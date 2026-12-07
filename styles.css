@@ -1,0 +1,132 @@
+body{
+    height: 100vh;
+    width: 100vw;
+    max-height: 100vh;
+    max-width: 100vw;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(255, 233, 201);
+    overflow: hidden;
+}
+
+#searchContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 15vh;
+    width: 100vw;
+}
+
+#searchBar{
+    border: none;
+    box-shadow: 0 0 3px brown ;
+    background-color: beige;
+    font-size: large;
+    font-weight: bold;
+    height: 40px;
+    width:20%;
+    border-radius: 10px;
+    padding: 0 0 0 10px;
+}
+
+#searchButton{
+    margin-left: 20px;
+    height: 40px;
+    width: 70px;
+    border-radius: 20px;
+    border: none;
+    background-color: burlywood;
+    color: rgb(0, 0, 55);
+    cursor: pointer;
+    transition: 200ms ease-in-out;
+    box-shadow: 0 0 2px brown;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+#searchButton:hover{
+    background-color: rgb(234, 177, 91);
+    box-shadow: 0 0 5px brown;
+}
+
+#searchButton:active{
+    background-color: rgb(241, 174, 174);
+}
+
+#main{
+    height: 85vh;
+    width: 100vw;
+    background-color: bisque;
+    display: none;
+    flex-direction: column;
+}
+
+#title{
+    font-size: 50px;
+    max-width: fit-content;
+    margin-inline: auto;
+    background-color:rgb(255, 222, 160) ;
+    padding: 20px 20px;
+    border-radius: 20px;
+    transition: 500ms ease-in-out;
+    margin-top: 20px;
+}
+
+#title:hover{
+    box-shadow: 0 2px 12px rgba(148, 5, 5, 0.607);
+}
+
+#icon{
+    height: 90px;
+    width: 90px;
+    background-color: rgb(255, 195, 195);
+    padding: 10px 10px;
+    border: none;
+    margin-inline: auto;
+    border-radius: 20px;
+}
+
+.container{
+    height: 100px;
+    width: 200px;
+    border-radius: 30px;
+    background-color: beige;
+    box-shadow: 0 0 12px rgba(255, 124, 124, 0.262);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#containers{
+    margin-top: -70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:50%;
+    width: 100%;
+    gap: 200px;
+}
+
+.temp{
+    color: rgb(0, 26, 49);
+    font-weight: bold;
+    font-size: 30px;
+    font-family: monospace;
+    letter-spacing: 2px;
+}
+
+hr{
+    height: 2px;
+    width: 100%;
+    background-color: rgba(154, 0, 0, 0.429);
+    margin: 50px 0;
+}
+
+
+
+
+
+
+
+
+
+
